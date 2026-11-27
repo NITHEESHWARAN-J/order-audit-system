@@ -77,4 +77,77 @@ order-audit-system/
 
 ## Getting Started
 
-### Pr
+### Prerequisites
+
+- Node.js
+- npm
+- Supabase account
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/NITHEESHWARAN-J/order-audit-system.git
+```
+
+### 2. Navigate to the Frontend
+
+```bash
+cd order-audit-system/frontend
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure Environment Variables
+
+Create a `.env.local` file inside the `frontend` directory.
+
+Add your Supabase credentials:
+
+```env
+NEXT_PUBLIC_SUPABASE_URL=your_supabase_project_url
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
+```
+
+Add any other required API credentials locally as needed. Never commit secret keys to GitHub.
+
+### 5. Run the Development Server
+
+```bash
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## Database
+
+The project uses Supabase as its database platform.
+
+The database schema is available at:
+
+`database/schema.sql`
+
+Database migrations can be maintained inside:
+
+`database/migrations/`
+
+## Future Enhancements
+
+- Expanded backend service architecture.
+- Advanced analytics and reporting.
+- Enhanced AI-powered business insights.
+- Additional audit and monitoring capabilities.
+- Improved data visualization.
+
+## Author
+
+**J. Nitheeshwaran**
+
+GitHub: [NITHEESHWARAN-J](https://github.com/NITHEESHWARAN-J)
+
+---
+
+*Order Audit System – Centralizing business operations with intelligent auditing and management.*

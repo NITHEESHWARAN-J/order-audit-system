@@ -539,7 +539,7 @@ export default function PurchasesPage() {
                     className="border-b last:border-0 hover:bg-orange-50/40"
                   >
                     <td className="p-4 font-semibold text-slate-800">
-                      {purchase.purchase_numbe}
+                      {purchase.purchase_number}
                     </td>
 
                     <td className="p-4 text-slate-700">

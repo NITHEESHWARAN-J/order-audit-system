@@ -120,7 +120,7 @@ Add any other required API credentials locally as needed. Never commit secret ke
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+Open [http://localhost:3001](http://localhost:3000) in your browser.
 
 ## Database
 
